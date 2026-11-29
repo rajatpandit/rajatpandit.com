@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-26T07:20:59.632Z",
+  "generatedAt": "2026-11-29T14:00:52.556Z",
   "siteUrl": "https://rajatpandit.com",
   "images": {
     "1": {
@@ -76,17 +76,11 @@
     },
     "1serverless-inference-cold-start": {
       "source": "~/assets/images/1serverless-inference-cold-start-hero.jpeg",
-      "url": "https://rajatpandit.com/_astro/1serverless-inference-cold-start-hero.CgfLl8N__Z18B5bf.webp",
-      "format": "webp",
-      "bytes": 159638,
+      "url": "https://rajatpandit.com/_astro/1serverless-inference-cold-start-hero.CgfLl8N_.png",
+      "format": "png",
+      "bytes": 2284552,
       "variants": [
-        "1serverless-inference-cold-start-hero.CgfLl8N__Z18B5bf.webp",
-        "1serverless-inference-cold-start-hero.CgfLl8N_.png",
-        "1serverless-inference-cold-start-hero.CgfLl8N__19CBxT.jpg",
-        "1serverless-inference-cold-start-hero.CgfLl8N__Z29biRi.webp",
-        "1serverless-inference-cold-start-hero.CgfLl8N__Z2rhelu.webp",
-        "1serverless-inference-cold-start-hero.CgfLl8N__ZJfI4n.webp",
-        "1serverless-inference-cold-start-hero.CgfLl8N__Zdct3x.webp"
+        "1serverless-inference-cold-start-hero.CgfLl8N_.png"
       ]
     },
     "2-4-structured-sparse-matrix": {
@@ -609,17 +603,11 @@
     },
     "ai_pilot_failure_valley_1769265101000": {
       "source": "~/assets/images/ai_pilot_failure_valley_1769265101000.jpeg",
-      "url": "https://rajatpandit.com/_astro/ai_pilot_failure_valley_1769265101000.XWPCEnvw_25yWs9.webp",
-      "format": "webp",
-      "bytes": 194810,
+      "url": "https://rajatpandit.com/_astro/ai_pilot_failure_valley_1769265101000.XWPCEnvw.png",
+      "format": "png",
+      "bytes": 1890287,
       "variants": [
-        "ai_pilot_failure_valley_1769265101000.XWPCEnvw_25yWs9.webp",
-        "ai_pilot_failure_valley_1769265101000.XWPCEnvw.png",
-        "ai_pilot_failure_valley_1769265101000.XWPCEnvw_2cbw1J.webp",
-        "ai_pilot_failure_valley_1769265101000.XWPCEnvw_52j5e.webp",
-        "ai_pilot_failure_valley_1769265101000.XWPCEnvw_W6daL.jpg",
-        "ai_pilot_failure_valley_1769265101000.XWPCEnvw_Z1GtDU2.webp",
-        "ai_pilot_failure_valley_1769265101000.XWPCEnvw_zGzSC.webp"
+        "ai_pilot_failure_valley_1769265101000.XWPCEnvw.png"
       ]
     },
     "airllm-gpu-accessibility-trap": {
@@ -845,17 +833,11 @@
     },
     "automated-agent-trajectory-evaluation": {
       "source": "~/assets/images/automated-agent-trajectory-evaluation-hero.jpeg",
-      "url": "https://rajatpandit.com/_astro/automated-agent-trajectory-evaluation-hero.-zzVofE__YtoKL.webp",
-      "format": "webp",
-      "bytes": 226154,
+      "url": "https://rajatpandit.com/_astro/automated-agent-trajectory-evaluation-hero.-zzVofE_.png",
+      "format": "png",
+      "bytes": 2586182,
       "variants": [
-        "automated-agent-trajectory-evaluation-hero.-zzVofE__YtoKL.webp",
-        "automated-agent-trajectory-evaluation-hero.-zzVofE_.png",
-        "automated-agent-trajectory-evaluation-hero.-zzVofE__Z1q0J2p.webp",
-        "automated-agent-trajectory-evaluation-hero.-zzVofE__ZGmM8w.webp",
-        "automated-agent-trajectory-evaluation-hero.-zzVofE__ZaE0m.webp",
-        "automated-agent-trajectory-evaluation-hero.-zzVofE__ZiON5q.jpg",
-        "automated-agent-trajectory-evaluation-hero.-zzVofE__Zlmqjg.webp"
+        "automated-agent-trajectory-evaluation-hero.-zzVofE_.png"
       ]
     },
     "benchmarking-edge-silicon-npu-vs-gpu-inference": {
@@ -1263,18 +1245,12 @@
     },
     "contrarian-takes-infrastructure": {
       "source": "~/assets/images/contrarian-takes-infrastructure-hero.jpeg",
-      "url": "https://rajatpandit.com/_astro/contrarian-takes-infrastructure-hero.Ce58JXBs_7fB2t.webp",
-      "format": "webp",
-      "bytes": 132252,
+      "url": "https://rajatpandit.com/_astro/contrarian-takes-infrastructure-hero.Ce58JXBs.png",
+      "format": "png",
+      "bytes": 1436829,
       "variants": [
-        "contrarian-takes-infrastructure-hero.Ce58JXBs_7fB2t.webp",
-        "contrarian-takes-infrastructure-explainer.Dk0ntV31.png",
         "contrarian-takes-infrastructure-hero.Ce58JXBs.png",
-        "contrarian-takes-infrastructure-hero.Ce58JXBs_1ChMHm.webp",
-        "contrarian-takes-infrastructure-hero.Ce58JXBs_2l7rhh.webp",
-        "contrarian-takes-infrastructure-hero.Ce58JXBs_Z1WWAz.webp",
-        "contrarian-takes-infrastructure-hero.Ce58JXBs_Z2f1vjg.jpg",
-        "contrarian-takes-infrastructure-hero.Ce58JXBs_ZCuAqL.webp"
+        "contrarian-takes-infrastructure-explainer.Dk0ntV31.png"
       ]
     },
     "cost-per-resolved-task-pricing-agentic-workflows-outcomes": {
@@ -1305,33 +1281,21 @@
     },
     "cuda-monopoly-breaks-scale-amd": {
       "source": "~/assets/images/cuda-monopoly-breaks-scale-amd-hero.jpeg",
-      "url": "https://rajatpandit.com/_astro/cuda-monopoly-breaks-scale-amd-hero.CrVgi3np_rSYDW.webp",
-      "format": "webp",
-      "bytes": 135130,
+      "url": "https://rajatpandit.com/_astro/cuda-monopoly-breaks-scale-amd-hero.CrVgi3np.png",
+      "format": "png",
+      "bytes": 1715201,
       "variants": [
-        "cuda-monopoly-breaks-scale-amd-hero.CrVgi3np_rSYDW.webp",
-        "cuda-monopoly-breaks-scale-amd-explainer.BIEnDKeq.png",
         "cuda-monopoly-breaks-scale-amd-hero.CrVgi3np.png",
-        "cuda-monopoly-breaks-scale-amd-hero.CrVgi3np_1OxLq5.webp",
-        "cuda-monopoly-breaks-scale-amd-hero.CrVgi3np_Z1AU5rQ.webp",
-        "cuda-monopoly-breaks-scale-amd-hero.CrVgi3np_Z1LLVlD.jpg",
-        "cuda-monopoly-breaks-scale-amd-hero.CrVgi3np_Z1uLwqX.webp",
-        "cuda-monopoly-breaks-scale-amd-hero.CrVgi3np_ZVgAhN.webp"
+        "cuda-monopoly-breaks-scale-amd-explainer.BIEnDKeq.png"
       ]
     },
     "data-gravity-cloud-agnostic": {
       "source": "~/assets/images/data-gravity-cloud-agnostic-hero.jpeg",
-      "url": "https://rajatpandit.com/_astro/data-gravity-cloud-agnostic-hero.C6k8TiP0_2dgOKh.webp",
-      "format": "webp",
-      "bytes": 80950,
+      "url": "https://rajatpandit.com/_astro/data-gravity-cloud-agnostic-hero.C6k8TiP0.png",
+      "format": "png",
+      "bytes": 2062102,
       "variants": [
-        "data-gravity-cloud-agnostic-hero.C6k8TiP0_2dgOKh.webp",
-        "data-gravity-cloud-agnostic-hero.C6k8TiP0.png",
-        "data-gravity-cloud-agnostic-hero.C6k8TiP0_24yALH.webp",
-        "data-gravity-cloud-agnostic-hero.C6k8TiP0_2jD58N.webp",
-        "data-gravity-cloud-agnostic-hero.C6k8TiP0_Z10yQ9q.jpg",
-        "data-gravity-cloud-agnostic-hero.C6k8TiP0_Z1Kx5tv.webp",
-        "data-gravity-cloud-agnostic-hero.C6k8TiP0_ZwwX7.webp"
+        "data-gravity-cloud-agnostic-hero.C6k8TiP0.png"
       ]
     },
     "data-gravity-cloud-agnostic-llms": {
@@ -1360,17 +1324,11 @@
     },
     "declarative-vs-open-ended-genui": {
       "source": "~/assets/images/declarative-vs-open-ended-genui.jpeg",
-      "url": "https://rajatpandit.com/_astro/declarative-vs-open-ended-genui.2g_t-zJX_ZjOWH9.webp",
-      "format": "webp",
-      "bytes": 189230,
+      "url": "https://rajatpandit.com/_astro/declarative-vs-open-ended-genui.2g_t-zJX.png",
+      "format": "png",
+      "bytes": 1804398,
       "variants": [
-        "declarative-vs-open-ended-genui.2g_t-zJX_ZjOWH9.webp",
-        "declarative-vs-open-ended-genui.2g_t-zJX.png",
-        "declarative-vs-open-ended-genui.2g_t-zJX_2bgYFh.jpg",
-        "declarative-vs-open-ended-genui.2g_t-zJX_4TmLu.webp",
-        "declarative-vs-open-ended-genui.2g_t-zJX_Z1HM53Q.webp",
-        "declarative-vs-open-ended-genui.2g_t-zJX_ZfgJe0.webp",
-        "declarative-vs-open-ended-genui.2g_t-zJX_ZyociB.webp"
+        "declarative-vs-open-ended-genui.2g_t-zJX.png"
       ]
     },
     "default": {
@@ -1430,17 +1388,11 @@
     },
     "distillation-2026-hidden-arms-race": {
       "source": "~/assets/images/distillation-2026-hidden-arms-race-hero.jpeg",
-      "url": "https://rajatpandit.com/_astro/distillation-2026-hidden-arms-race-hero.Bqt9aw7R_Z1aRFU5.webp",
-      "format": "webp",
-      "bytes": 283608,
+      "url": "https://rajatpandit.com/_astro/distillation-2026-hidden-arms-race-hero.Bqt9aw7R.png",
+      "format": "png",
+      "bytes": 2669216,
       "variants": [
-        "distillation-2026-hidden-arms-race-hero.Bqt9aw7R_Z1aRFU5.webp",
-        "distillation-2026-hidden-arms-race-hero.Bqt9aw7R.png",
-        "distillation-2026-hidden-arms-race-hero.Bqt9aw7R_2og8NF.jpg",
-        "distillation-2026-hidden-arms-race-hero.Bqt9aw7R_Z1hMIVP.webp",
-        "distillation-2026-hidden-arms-race-hero.Bqt9aw7R_Z2vepWo.webp",
-        "distillation-2026-hidden-arms-race-hero.Bqt9aw7R_Zcu6qg.webp",
-        "distillation-2026-hidden-arms-race-hero.Bqt9aw7R_ZhcmaI.webp"
+        "distillation-2026-hidden-arms-race-hero.Bqt9aw7R.png"
       ]
     },
     "dynamic-lora-adapters-anti-monolith": {
@@ -1536,17 +1488,11 @@
     },
     "gemini_cli_hooks_diagram_1769265103000": {
       "source": "~/assets/images/gemini_cli_hooks_diagram_1769265103000.jpeg",
-      "url": "https://rajatpandit.com/_astro/gemini_cli_hooks_diagram_1769265103000.Bhn8CVpF_aSNI9.webp",
-      "format": "webp",
-      "bytes": 206704,
+      "url": "https://rajatpandit.com/_astro/gemini_cli_hooks_diagram_1769265103000.Bhn8CVpF.png",
+      "format": "png",
+      "bytes": 1876907,
       "variants": [
-        "gemini_cli_hooks_diagram_1769265103000.Bhn8CVpF_aSNI9.webp",
-        "gemini_cli_hooks_diagram_1769265103000.Bhn8CVpF.png",
-        "gemini_cli_hooks_diagram_1769265103000.Bhn8CVpF_1EhjTJ.webp",
-        "gemini_cli_hooks_diagram_1769265103000.Bhn8CVpF_1rzSh2.webp",
-        "gemini_cli_hooks_diagram_1769265103000.Bhn8CVpF_1s7LUp.jpg",
-        "gemini_cli_hooks_diagram_1769265103000.Bhn8CVpF_Z1TT756.webp",
-        "gemini_cli_hooks_diagram_1769265103000.Bhn8CVpF_Z28IGyv.webp"
+        "gemini_cli_hooks_diagram_1769265103000.Bhn8CVpF.png"
       ]
     },
     "generative-ui-blueprint": {
@@ -1566,17 +1512,11 @@
     },
     "genkit-flows-vs-langchain-chains": {
       "source": "~/assets/images/genkit-flows-vs-langchain-chains.jpeg",
-      "url": "https://rajatpandit.com/_astro/genkit-flows-vs-langchain-chains.B1dLQiSk_Z246wWt.webp",
-      "format": "webp",
-      "bytes": 182392,
+      "url": "https://rajatpandit.com/_astro/genkit-flows-vs-langchain-chains.B1dLQiSk.png",
+      "format": "png",
+      "bytes": 1819726,
       "variants": [
-        "genkit-flows-vs-langchain-chains.B1dLQiSk_Z246wWt.webp",
-        "genkit-flows-vs-langchain-chains.B1dLQiSk.png",
-        "genkit-flows-vs-langchain-chains.B1dLQiSk_Z1jaoXq.webp",
-        "genkit-flows-vs-langchain-chains.B1dLQiSk_ZF3iWC.webp",
-        "genkit-flows-vs-langchain-chains.B1dLQiSk_ZIXmvQ.webp",
-        "genkit-flows-vs-langchain-chains.B1dLQiSk_rRUX8.jpg",
-        "genkit-flows-vs-langchain-chains.B1dLQiSk_xEwlG.webp"
+        "genkit-flows-vs-langchain-chains.B1dLQiSk.png"
       ]
     },
     "gitops-agentic": {
@@ -1770,18 +1710,12 @@
     },
     "inference-cost-wall": {
       "source": "~/assets/images/inference-cost-wall-hero.jpeg",
-      "url": "https://rajatpandit.com/_astro/inference-cost-wall-hero.cjXNUMj9_1moUoN.webp",
-      "format": "webp",
-      "bytes": 226870,
+      "url": "https://rajatpandit.com/_astro/inference-cost-wall-hero.cjXNUMj9.png",
+      "format": "png",
+      "bytes": 2008550,
       "variants": [
-        "inference-cost-wall-hero.cjXNUMj9_1moUoN.webp",
-        "inference-cost-wall-explainer.Cwcm7RKe.png",
         "inference-cost-wall-hero.cjXNUMj9.png",
-        "inference-cost-wall-hero.cjXNUMj9_22oEC0.jpg",
-        "inference-cost-wall-hero.cjXNUMj9_2jWQLN.webp",
-        "inference-cost-wall-hero.cjXNUMj9_Z1vpmty.webp",
-        "inference-cost-wall-hero.cjXNUMj9_Z2oU7Rp.webp",
-        "inference-cost-wall-hero.cjXNUMj9_ZLVIzo.webp"
+        "inference-cost-wall-explainer.Cwcm7RKe.png"
       ]
     },
     "inference-lever-victorian": {
@@ -1994,17 +1928,11 @@
     },
     "local-70b-hardware-etching": {
       "source": "~/assets/images/local-70b-hardware-etching.jpeg",
-      "url": "https://rajatpandit.com/_astro/local-70b-hardware-etching.B2wDCuDr_ZYmTnH.webp",
-      "format": "webp",
-      "bytes": 160648,
+      "url": "https://rajatpandit.com/_astro/local-70b-hardware-etching.B2wDCuDr.png",
+      "format": "png",
+      "bytes": 1824872,
       "variants": [
-        "local-70b-hardware-etching.B2wDCuDr_ZYmTnH.webp",
-        "local-70b-hardware-etching.B2wDCuDr.png",
-        "local-70b-hardware-etching.B2wDCuDr_1FppGI.webp",
-        "local-70b-hardware-etching.B2wDCuDr_BdnYP.webp",
-        "local-70b-hardware-etching.B2wDCuDr_ZD0E7B.webp",
-        "local-70b-hardware-etching.B2wDCuDr_ZE41VK.webp",
-        "local-70b-hardware-etching.B2wDCuDr_edjib.jpg"
+        "local-70b-hardware-etching.B2wDCuDr.png"
       ]
     },
     "local-first-mcp-air-gapped-tool-calling-llama-cpp": {
@@ -2025,18 +1953,12 @@
     },
     "mcp-eating-ai-tooling-stack": {
       "source": "~/assets/images/mcp-eating-ai-tooling-stack-hero.jpeg",
-      "url": "https://rajatpandit.com/_astro/mcp-eating-ai-tooling-stack-hero.C8cWZvWZ_Zsq0ee.webp",
-      "format": "webp",
-      "bytes": 176754,
+      "url": "https://rajatpandit.com/_astro/mcp-eating-ai-tooling-stack-hero.C8cWZvWZ.png",
+      "format": "png",
+      "bytes": 1869596,
       "variants": [
-        "mcp-eating-ai-tooling-stack-hero.C8cWZvWZ_Zsq0ee.webp",
-        "mcp-eating-ai-tooling-stack-explainer.DqI_Q-2r.png",
         "mcp-eating-ai-tooling-stack-hero.C8cWZvWZ.png",
-        "mcp-eating-ai-tooling-stack-hero.C8cWZvWZ_23ysGn.jpg",
-        "mcp-eating-ai-tooling-stack-hero.C8cWZvWZ_Z1KVPnd.webp",
-        "mcp-eating-ai-tooling-stack-hero.C8cWZvWZ_Z1OQSVr.webp",
-        "mcp-eating-ai-tooling-stack-hero.C8cWZvWZ_Z2p3Vo1.webp",
-        "mcp-eating-ai-tooling-stack-hero.C8cWZvWZ_Zxe03T.webp"
+        "mcp-eating-ai-tooling-stack-explainer.DqI_Q-2r.png"
       ]
     },
     "mcp-neutral-foundation-governance-enterprise-adopters": {
@@ -2119,17 +2041,11 @@
     },
     "mega": {
       "source": "~/assets/images/mega.jpeg",
-      "url": "https://rajatpandit.com/_astro/mega.D1owb4cl_Z2m1VXU.webp",
-      "format": "webp",
-      "bytes": 184676,
+      "url": "https://rajatpandit.com/_astro/mega.D1owb4cl.png",
+      "format": "png",
+      "bytes": 6423119,
       "variants": [
-        "mega.D1owb4cl_Z2m1VXU.webp",
-        "mega.D1owb4cl.png",
-        "mega.D1owb4cl_2imysA.webp",
-        "mega.D1owb4cl_PQ2Vb.webp",
-        "mega.D1owb4cl_Z2pHHfY.webp",
-        "mega.D1owb4cl_ZA9o8C.jpg",
-        "mega.D1owb4cl_ZIIhBg.webp"
+        "mega.D1owb4cl.png"
       ]
     },
     "megakernel": {
@@ -2336,17 +2252,11 @@
     },
     "nccl_ring_failure_notebook_1769265047506": {
       "source": "~/assets/images/nccl_ring_failure_notebook_1769265047506.jpeg",
-      "url": "https://rajatpandit.com/_astro/nccl_ring_failure_notebook_1769265047506.DBbOHb-Q_Z2vD7cA.webp",
-      "format": "webp",
-      "bytes": 181710,
+      "url": "https://rajatpandit.com/_astro/nccl_ring_failure_notebook_1769265047506.DBbOHb-Q.png",
+      "format": "png",
+      "bytes": 1838633,
       "variants": [
-        "nccl_ring_failure_notebook_1769265047506.DBbOHb-Q_Z2vD7cA.webp",
-        "nccl_ring_failure_notebook_1769265047506.DBbOHb-Q.png",
-        "nccl_ring_failure_notebook_1769265047506.DBbOHb-Q_1NOYJD.webp",
-        "nccl_ring_failure_notebook_1769265047506.DBbOHb-Q_BOzli.webp",
-        "nccl_ring_failure_notebook_1769265047506.DBbOHb-Q_HX8dJ.webp",
-        "nccl_ring_failure_notebook_1769265047506.DBbOHb-Q_Z12Dlfw.webp",
-        "nccl_ring_failure_notebook_1769265047506.DBbOHb-Q_tdMBQ.jpg"
+        "nccl_ring_failure_notebook_1769265047506.DBbOHb-Q.png"
       ]
     },
     "neocloud-consolidation-wave": {
@@ -2360,17 +2270,11 @@
     },
     "network_jitter_lab_vs_factory_1769265008999": {
       "source": "~/assets/images/network_jitter_lab_vs_factory_1769265008999.jpeg",
-      "url": "https://rajatpandit.com/_astro/network_jitter_lab_vs_factory_1769265008999.GVB4WIIN_Z1T2vaw.webp",
-      "format": "webp",
-      "bytes": 185430,
+      "url": "https://rajatpandit.com/_astro/network_jitter_lab_vs_factory_1769265008999.GVB4WIIN.png",
+      "format": "png",
+      "bytes": 1779675,
       "variants": [
-        "network_jitter_lab_vs_factory_1769265008999.GVB4WIIN_Z1T2vaw.webp",
-        "network_jitter_lab_vs_factory_1769265008999.GVB4WIIN.png",
-        "network_jitter_lab_vs_factory_1769265008999.GVB4WIIN_20IDkS.jpg",
-        "network_jitter_lab_vs_factory_1769265008999.GVB4WIIN_260Upx.webp",
-        "network_jitter_lab_vs_factory_1769265008999.GVB4WIIN_Z1GAbYj.webp",
-        "network_jitter_lab_vs_factory_1769265008999.GVB4WIIN_ZqIgJ9.webp",
-        "network_jitter_lab_vs_factory_1769265008999.GVB4WIIN_bnUC2.webp"
+        "network_jitter_lab_vs_factory_1769265008999.GVB4WIIN.png"
       ]
     },
     "network_topology_blueprint_1769394319561": {
@@ -2551,17 +2455,11 @@
     },
     "pagedattention-vs-ringattention": {
       "source": "~/assets/images/pagedattention-vs-ringattention.jpeg",
-      "url": "https://rajatpandit.com/_astro/pagedattention-vs-ringattention.B9LzBWuG_OFw9d.webp",
-      "format": "webp",
-      "bytes": 155770,
+      "url": "https://rajatpandit.com/_astro/pagedattention-vs-ringattention.B9LzBWuG.png",
+      "format": "png",
+      "bytes": 1759277,
       "variants": [
-        "pagedattention-vs-ringattention.B9LzBWuG_OFw9d.webp",
-        "pagedattention-vs-ringattention.B9LzBWuG.png",
-        "pagedattention-vs-ringattention.B9LzBWuG_16dtnq.webp",
-        "pagedattention-vs-ringattention.B9LzBWuG_L2mmV.webp",
-        "pagedattention-vs-ringattention.B9LzBWuG_Z1JoEhi.jpg",
-        "pagedattention-vs-ringattention.B9LzBWuG_ZGsXrU.webp",
-        "pagedattention-vs-ringattention.B9LzBWuG_rTTik.webp"
+        "pagedattention-vs-ringattention.B9LzBWuG.png"
       ]
     },
     "pandl-deep-dive": {
@@ -2676,17 +2574,11 @@
     },
     "predictive-auto-scaling-queue-depth": {
       "source": "~/assets/images/predictive-auto-scaling-queue-depth.jpeg",
-      "url": "https://rajatpandit.com/_astro/predictive-auto-scaling-queue-depth.i-pcxmGk_Z12wdw0.webp",
-      "format": "webp",
-      "bytes": 167580,
+      "url": "https://rajatpandit.com/_astro/predictive-auto-scaling-queue-depth.i-pcxmGk.png",
+      "format": "png",
+      "bytes": 1765485,
       "variants": [
-        "predictive-auto-scaling-queue-depth.i-pcxmGk_Z12wdw0.webp",
-        "predictive-auto-scaling-queue-depth.i-pcxmGk.png",
-        "predictive-auto-scaling-queue-depth.i-pcxmGk_14mOo2.webp",
-        "predictive-auto-scaling-queue-depth.i-pcxmGk_1CRKxc.webp",
-        "predictive-auto-scaling-queue-depth.i-pcxmGk_1MXYhl.jpg",
-        "predictive-auto-scaling-queue-depth.i-pcxmGk_Xegn9.webp",
-        "predictive-auto-scaling-queue-depth.i-pcxmGk_ZFu0xQ.webp"
+        "predictive-auto-scaling-queue-depth.i-pcxmGk.png"
       ]
     },
     "preface": {
@@ -2763,17 +2655,11 @@
     },
     "qwen3-tpu": {
       "source": "~/assets/images/qwen3-tpu-hero.jpeg",
-      "url": "https://rajatpandit.com/_astro/qwen3-tpu-hero.Bx-0K99m_1YdQ5S.webp",
-      "format": "webp",
-      "bytes": 208504,
+      "url": "https://rajatpandit.com/_astro/qwen3-tpu-hero.Bx-0K99m.png",
+      "format": "png",
+      "bytes": 6486342,
       "variants": [
-        "qwen3-tpu-hero.Bx-0K99m_1YdQ5S.webp",
-        "qwen3-tpu-hero.Bx-0K99m.png",
-        "qwen3-tpu-hero.Bx-0K99m_2ebAsA.webp",
-        "qwen3-tpu-hero.Bx-0K99m_Z16OWM6.webp",
-        "qwen3-tpu-hero.Bx-0K99m_Z1UhATQ.jpg",
-        "qwen3-tpu-hero.Bx-0K99m_ZQddNJ.webp",
-        "qwen3-tpu-hero.Bx-0K99m_ZjjU3Q.webp"
+        "qwen3-tpu-hero.Bx-0K99m.png"
       ]
     },
     "rack-scale-ai": {
@@ -2802,32 +2688,20 @@
     },
     "radix_attn_cinematic": {
       "source": "~/assets/images/radix_attn_cinematic.jpeg",
-      "url": "https://rajatpandit.com/_astro/radix_attn_cinematic.0Hk7HriN_E2oRh.webp",
-      "format": "webp",
-      "bytes": 434920,
+      "url": "https://rajatpandit.com/_astro/radix_attn_cinematic.0Hk7HriN.png",
+      "format": "png",
+      "bytes": 10473681,
       "variants": [
-        "radix_attn_cinematic.0Hk7HriN_E2oRh.webp",
-        "radix_attn_cinematic.0Hk7HriN.png",
-        "radix_attn_cinematic.0Hk7HriN_2oTKxY.webp",
-        "radix_attn_cinematic.0Hk7HriN_Z1IpWIq.jpg",
-        "radix_attn_cinematic.0Hk7HriN_Z1Uer1x.webp",
-        "radix_attn_cinematic.0Hk7HriN_ZWR9IQ.webp",
-        "radix_attn_cinematic.0Hk7HriN_ZxbOps.webp"
+        "radix_attn_cinematic.0Hk7HriN.png"
       ]
     },
     "real-time-audio-vad": {
       "source": "~/assets/images/real-time-audio-vad.jpeg",
-      "url": "https://rajatpandit.com/_astro/real-time-audio-vad.ngj8WKW8_ZrIqpa.webp",
-      "format": "webp",
-      "bytes": 214716,
+      "url": "https://rajatpandit.com/_astro/real-time-audio-vad.ngj8WKW8.png",
+      "format": "png",
+      "bytes": 2014412,
       "variants": [
-        "real-time-audio-vad.ngj8WKW8_ZrIqpa.webp",
-        "real-time-audio-vad.ngj8WKW8.png",
-        "real-time-audio-vad.ngj8WKW8_1wvWrg.webp",
-        "real-time-audio-vad.ngj8WKW8_Z19XpyF.webp",
-        "real-time-audio-vad.ngj8WKW8_Z1U687k.jpg",
-        "real-time-audio-vad.ngj8WKW8_Z1ufAMa.webp",
-        "real-time-audio-vad.ngj8WKW8_ZcK4BO.webp"
+        "real-time-audio-vad.ngj8WKW8.png"
       ]
     },
     "real-time-text-clustering-cache": {
@@ -2863,17 +2737,11 @@
     },
     "reliability_tax_scale_1769264919484": {
       "source": "~/assets/images/reliability_tax_scale_1769264919484.jpeg",
-      "url": "https://rajatpandit.com/_astro/reliability_tax_scale_1769264919484.CoUbY75l_2fhtPr.webp",
-      "format": "webp",
-      "bytes": 193068,
+      "url": "https://rajatpandit.com/_astro/reliability_tax_scale_1769264919484.CoUbY75l.png",
+      "format": "png",
+      "bytes": 1896292,
       "variants": [
-        "reliability_tax_scale_1769264919484.CoUbY75l_2fhtPr.webp",
-        "reliability_tax_scale_1769264919484.CoUbY75l.png",
-        "reliability_tax_scale_1769264919484.CoUbY75l_AxOQ.jpg",
-        "reliability_tax_scale_1769264919484.CoUbY75l_Z2n5a9w.webp",
-        "reliability_tax_scale_1769264919484.CoUbY75l_Z3Ho3t.webp",
-        "reliability_tax_scale_1769264919484.CoUbY75l_ZCdkcD.webp",
-        "reliability_tax_scale_1769264919484.CoUbY75l_ZIlSdw.webp"
+        "reliability_tax_scale_1769264919484.CoUbY75l.png"
       ]
     },
     "roi-of-edge-ai": {
@@ -2952,17 +2820,11 @@
     },
     "semantic-caching-at-scale": {
       "source": "~/assets/images/semantic-caching-at-scale-hero.jpeg",
-      "url": "https://rajatpandit.com/_astro/semantic-caching-at-scale-hero.D0w4OKGB_ZFcoxq.webp",
-      "format": "webp",
-      "bytes": 216252,
+      "url": "https://rajatpandit.com/_astro/semantic-caching-at-scale-hero.D0w4OKGB.png",
+      "format": "png",
+      "bytes": 2494761,
       "variants": [
-        "semantic-caching-at-scale-hero.D0w4OKGB_ZFcoxq.webp",
-        "semantic-caching-at-scale-hero.D0w4OKGB.png",
-        "semantic-caching-at-scale-hero.D0w4OKGB_HIDrt.jpg",
-        "semantic-caching-at-scale-hero.D0w4OKGB_ZCbfU6.webp",
-        "semantic-caching-at-scale-hero.D0w4OKGB_ZRRnVk.webp",
-        "semantic-caching-at-scale-hero.D0w4OKGB_ZUy0Gu.webp",
-        "semantic-caching-at-scale-hero.D0w4OKGB_ZtquJb.webp"
+        "semantic-caching-at-scale-hero.D0w4OKGB.png"
       ]
     },
     "serverless-inference-cold-start": {
@@ -3098,17 +2960,11 @@
     },
     "structured-agent-memory-vs-vector-search": {
       "source": "~/assets/images/structured-agent-memory-vs-vector-search-hero.jpeg",
-      "url": "https://rajatpandit.com/_astro/structured-agent-memory-vs-vector-search-hero.DuOMkA_d_Z22pjmD.webp",
-      "format": "webp",
-      "bytes": 202028,
+      "url": "https://rajatpandit.com/_astro/structured-agent-memory-vs-vector-search-hero.DuOMkA_d.png",
+      "format": "png",
+      "bytes": 2492800,
       "variants": [
-        "structured-agent-memory-vs-vector-search-hero.DuOMkA_d_Z22pjmD.webp",
-        "structured-agent-memory-vs-vector-search-hero.DuOMkA_d.png",
-        "structured-agent-memory-vs-vector-search-hero.DuOMkA_d_1y7bIU.webp",
-        "structured-agent-memory-vs-vector-search-hero.DuOMkA_d_2Ryee.webp",
-        "structured-agent-memory-vs-vector-search-hero.DuOMkA_d_Z2haihW.webp",
-        "structured-agent-memory-vs-vector-search-hero.DuOMkA_d_ZBgmue.webp",
-        "structured-agent-memory-vs-vector-search-hero.DuOMkA_d_ZWn761.jpg"
+        "structured-agent-memory-vs-vector-search-hero.DuOMkA_d.png"
       ]
     },
     "sutdio": {
@@ -3153,17 +3009,11 @@
     },
     "the-a2a-protocol": {
       "source": "~/assets/images/the-a2a-protocol-hero.jpeg",
-      "url": "https://rajatpandit.com/_astro/the-a2a-protocol-hero.B8VNr20A_YeMTB.webp",
-      "format": "webp",
-      "bytes": 175368,
+      "url": "https://rajatpandit.com/_astro/the-a2a-protocol-hero.B8VNr20A.png",
+      "format": "png",
+      "bytes": 1831043,
       "variants": [
-        "the-a2a-protocol-hero.B8VNr20A_YeMTB.webp",
-        "the-a2a-protocol-hero.B8VNr20A.png",
-        "the-a2a-protocol-hero.B8VNr20A_2t7KhM.webp",
-        "the-a2a-protocol-hero.B8VNr20A_Z2gsRpw.jpg",
-        "the-a2a-protocol-hero.B8VNr20A_Z3Q5pW.webp",
-        "the-a2a-protocol-hero.B8VNr20A_ZVX0LP.webp",
-        "the-a2a-protocol-hero.B8VNr20A_zkGQq.webp"
+        "the-a2a-protocol-hero.B8VNr20A.png"
       ]
     },
     "the-blackboard-architecture": {
@@ -3183,17 +3033,11 @@
     },
     "the-context-window-roi": {
       "source": "~/assets/images/the-context-window-roi.jpeg",
-      "url": "https://rajatpandit.com/_astro/the-context-window-roi.DNeyDl3X_Zravtm.webp",
-      "format": "webp",
-      "bytes": 282484,
+      "url": "https://rajatpandit.com/_astro/the-context-window-roi.DNeyDl3X.png",
+      "format": "png",
+      "bytes": 2189659,
       "variants": [
-        "the-context-window-roi.DNeyDl3X_Zravtm.webp",
-        "the-context-window-roi.DNeyDl3X.png",
-        "the-context-window-roi.DNeyDl3X_1g3kWF.jpg",
-        "the-context-window-roi.DNeyDl3X_Z1v5beC.webp",
-        "the-context-window-roi.DNeyDl3X_Z27nxch.webp",
-        "the-context-window-roi.DNeyDl3X_Z7ba6B.webp",
-        "the-context-window-roi.DNeyDl3X_nmLMI.webp"
+        "the-context-window-roi.DNeyDl3X.png"
       ]
     },
     "the-displacement-doctrine-cover": {
@@ -3442,17 +3286,11 @@
     },
     "valuation-open-weights": {
       "source": "~/assets/images/valuation-open-weights.jpeg",
-      "url": "https://rajatpandit.com/_astro/valuation-open-weights.X4L3kpm1_2hBwzY.webp",
-      "format": "webp",
-      "bytes": 173808,
+      "url": "https://rajatpandit.com/_astro/valuation-open-weights.X4L3kpm1.png",
+      "format": "png",
+      "bytes": 1678775,
       "variants": [
-        "valuation-open-weights.X4L3kpm1_2hBwzY.webp",
-        "valuation-open-weights.X4L3kpm1.png",
-        "valuation-open-weights.X4L3kpm1_1VgIyv.webp",
-        "valuation-open-weights.X4L3kpm1_2qOFsP.webp",
-        "valuation-open-weights.X4L3kpm1_Z15lJLU.jpg",
-        "valuation-open-weights.X4L3kpm1_Z3UDwa.webp",
-        "valuation-open-weights.X4L3kpm1_xmHqu.webp"
+        "valuation-open-weights.X4L3kpm1.png"
       ]
     },
     "vision-transformer-vit-latency": {
@@ -3481,17 +3319,11 @@
     },
     "warp_stall_flame_graph_1769265105000": {
       "source": "~/assets/images/warp_stall_flame_graph_1769265105000.jpeg",
-      "url": "https://rajatpandit.com/_astro/warp_stall_flame_graph_1769265105000.DJ-wRgJ7_d1SDV.webp",
-      "format": "webp",
-      "bytes": 182252,
+      "url": "https://rajatpandit.com/_astro/warp_stall_flame_graph_1769265105000.DJ-wRgJ7.png",
+      "format": "png",
+      "bytes": 1906148,
       "variants": [
-        "warp_stall_flame_graph_1769265105000.DJ-wRgJ7_d1SDV.webp",
-        "warp_stall_flame_graph_1769265105000.DJ-wRgJ7.png",
-        "warp_stall_flame_graph_1769265105000.DJ-wRgJ7_1cg4d7.webp",
-        "warp_stall_flame_graph_1769265105000.DJ-wRgJ7_Z1LlXuV.webp",
-        "warp_stall_flame_graph_1769265105000.DJ-wRgJ7_Z1aOkEJ.webp",
-        "warp_stall_flame_graph_1769265105000.DJ-wRgJ7_Z29fdGN.jpg",
-        "warp_stall_flame_graph_1769265105000.DJ-wRgJ7_tqpDc.webp"
+        "warp_stall_flame_graph_1769265105000.DJ-wRgJ7.png"
       ]
     },
     "why-enterprises-need-caio": {
@@ -3525,17 +3357,11 @@
     },
     "writing-pallas-kernels-for-jax": {
       "source": "~/assets/images/writing-pallas-kernels-for-jax.jpeg",
-      "url": "https://rajatpandit.com/_astro/writing-pallas-kernels-for-jax.DWFxF-ox_mUtJr.webp",
-      "format": "webp",
-      "bytes": 182856,
+      "url": "https://rajatpandit.com/_astro/writing-pallas-kernels-for-jax.DWFxF-ox.png",
+      "format": "png",
+      "bytes": 1675946,
       "variants": [
-        "writing-pallas-kernels-for-jax.DWFxF-ox_mUtJr.webp",
-        "writing-pallas-kernels-for-jax.DWFxF-ox.png",
-        "writing-pallas-kernels-for-jax.DWFxF-ox_14VoVW.jpg",
-        "writing-pallas-kernels-for-jax.DWFxF-ox_1mTiL0.webp",
-        "writing-pallas-kernels-for-jax.DWFxF-ox_2fE0xk.webp",
-        "writing-pallas-kernels-for-jax.DWFxF-ox_2rdkY.webp",
-        "writing-pallas-kernels-for-jax.DWFxF-ox_Ha7fJ.webp"
+        "writing-pallas-kernels-for-jax.DWFxF-ox.png"
       ]
     },
     "xai_stack_cinematic": {
