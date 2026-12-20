@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T14:00:52.556Z",
+  "generatedAt": "2026-12-20T09:42:03.511Z",
   "siteUrl": "https://rajatpandit.com",
   "images": {
     "1": {
@@ -1417,8 +1417,8 @@
       "bytes": 153030,
       "variants": [
         "engineered-evolution-cover.R-MichYB_1QwyRC.webp",
-        "engineered-evolution-cover.R-MichYB_1R2Xgy.webp",
-        "engineered-evolution-cover.R-MichYB_e1n4L.webp"
+        "engineered-evolution-cover.R-MichYB_Z1Mj6u1.webp",
+        "engineered-evolution-cover.R-MichYB_Zz0ovy.webp"
       ]
     },
     "eval-gates-ci-agent-releases-regression-suites": {
@@ -2480,11 +2480,11 @@
       "variants": [
         "pillar-agentic-ai.CLoXLpTI_Z1HRQtf.webp",
         "pillar-agentic-ai.CLoXLpTI.png",
+        "pillar-agentic-ai.CLoXLpTI_DyoTf.webp",
         "pillar-agentic-ai.CLoXLpTI_Z1E2j2m.webp",
         "pillar-agentic-ai.CLoXLpTI_Z1UhRug.webp",
         "pillar-agentic-ai.CLoXLpTI_Z1dlJKi.webp",
         "pillar-agentic-ai.CLoXLpTI_Z204EEr.webp",
-        "pillar-agentic-ai.CLoXLpTI_ZHflRo.webp",
         "pillar-agentic-ai.CLoXLpTI_ZhRnsl.webp",
         "pillar-agentic-ai.CLoXLpTI_ZxT3pq.webp"
       ]
@@ -2498,9 +2498,9 @@
         "pillar-ai-engineering.DLz3raF7_RAaX3.webp",
         "pillar-ai-engineering.DLz3raF7.png",
         "pillar-ai-engineering.DLz3raF7_1UWDGF.webp",
+        "pillar-ai-engineering.DLz3raF7_2qgDhN.webp",
         "pillar-ai-engineering.DLz3raF7_YJI6X.webp",
         "pillar-ai-engineering.DLz3raF7_Z1VzfRf.webp",
-        "pillar-ai-engineering.DLz3raF7_Z1gRRU3.webp",
         "pillar-ai-engineering.DLz3raF7_Z2o99tj.webp",
         "pillar-ai-engineering.DLz3raF7_Zea2l9.webp",
         "pillar-ai-engineering.DLz3raF7_Zj6T0D.webp"
@@ -2515,9 +2515,9 @@
         "pillar-ai-infrastructure.BO1g7zoi_1XUsTd.webp",
         "pillar-ai-infrastructure.BO1g7zoi.png",
         "pillar-ai-infrastructure.BO1g7zoi_1Vpxz2.webp",
-        "pillar-ai-infrastructure.BO1g7zoi_1mYp81.webp",
         "pillar-ai-infrastructure.BO1g7zoi_IyjKu.webp",
         "pillar-ai-infrastructure.BO1g7zoi_PoYDp.webp",
+        "pillar-ai-infrastructure.BO1g7zoi_Z1Chq6E.webp",
         "pillar-ai-infrastructure.BO1g7zoi_Z26Fp9f.webp",
         "pillar-ai-infrastructure.BO1g7zoi_ng5oX.webp",
         "pillar-ai-infrastructure.BO1g7zoi_vIg5I.webp"
@@ -2533,10 +2533,10 @@
         "pillar-strategy.Dd92ZIle.png",
         "pillar-strategy.Dd92ZIle_1XtFMJ.webp",
         "pillar-strategy.Dd92ZIle_Tvg4p.webp",
-        "pillar-strategy.Dd92ZIle_Z1qfjPv.webp",
         "pillar-strategy.Dd92ZIle_ZMxVtE.webp",
         "pillar-strategy.Dd92ZIle_ZOEjtP.webp",
         "pillar-strategy.Dd92ZIle_ZRGBE6.webp",
+        "pillar-strategy.Dd92ZIle_ZSm15C.webp",
         "pillar-strategy.Dd92ZIle_ZXrtz6.webp"
       ]
     },
@@ -3048,9 +3048,9 @@
       "variants": [
         "the-displacement-doctrine-cover.Cl5gFAnI_1Yc0r2.webp",
         "the-displacement-doctrine-cover.Cl5gFAnI.png",
-        "the-displacement-doctrine-cover.Cl5gFAnI_Z1qLl97.webp",
-        "the-displacement-doctrine-cover.Cl5gFAnI_ZxWk2x.jpg",
-        "the-displacement-doctrine-cover.Cl5gFAnI_ZyADTH.webp"
+        "the-displacement-doctrine-cover.Cl5gFAnI_Z17x9i7.webp",
+        "the-displacement-doctrine-cover.Cl5gFAnI_ZR6IIV.webp",
+        "the-displacement-doctrine-cover.Cl5gFAnI_ZxWk2x.jpg"
       ]
     },
     "the-end-of-prompting": {
